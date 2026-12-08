@@ -54,6 +54,15 @@
     "logo": "napoli.png"
   },
   {
+    "regione": "piemonte",
+    "nome": "Consulta Giovanile di Cuneo",
+    "comune": "Cuneo (CN)",
+    "provincia": "Cuneo",
+    "email": "consulta.giovani@comune.cuneo.it",
+    "social": "https://www.instagram.com/consultagiovanilecuneo/",
+    "logo": "https://raw.githubusercontent.com/archiviogeneratioprs-lgtm/albo-consulte/main/loghi/cuneo-1796689521111.png"
+  },
+  {
     "regione": "sicilia",
     "nome": "Consulta Giovanile di Camastra",
     "comune": "Camastra (AG)",
